@@ -21,7 +21,7 @@
     "@mui/icons-material": "^7.0.2",
     "@mui/lab": "^7.0.0-beta.11",
     "@mui/material": "^7.0.2",
-    "@mui/x-date-pickers": "^8.5.1",
+    "@mui/x-date-pickers": "^9.17.0",
     "@react-router/node": "^8.5.2",
     "@react-router/serve": "^8.5.2",
     "aws-amplify": "^6.14.3",
