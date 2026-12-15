@@ -3,7 +3,7 @@
 #   -> tag the next release vM.N -> deploy prod from the tag.
 # From any other branch or tag (manual run, "Use workflow from"): the same checks, int deploy and tests, then prod,
 #   all from that ref, without a new version or tag (rollback: pick the release tag, v0.1 or later).
-# Needs the repo secret AWS_ACCOUNT_ID and variable AWS_REGION (aws-github-deploy's setup-role.sh sets both).
+# Needs the repo secret AWS_ACCOUNT_ID and variable AWS_REGION (agent-playbook sst-app's setup-role.sh sets both).
 
 name: Continuous Delivery
 

@@ -1,5 +1,7 @@
 # Planet visibility chart
 
+Status: done (2026-07-31)
+
 ## Objective
 
 Add a dedicated chart that summarizes when selected Solar System objects rise, reach their highest altitude, and set on each day in a date range. The vertical axis represents calendar days and the horizontal axis represents time of day from `00:00` to `24:00`. Matching events on adjacent days are connected, producing tracks that show how observing times change through the season.

@@ -1,5 +1,7 @@
 # Planet altitude chart implementation plan
 
+Status: done (2026-07-18). Story: [2-planet-altitude.md](2-planet-altitude.md).
+
 ## Goal
 
 Implement the story in [2-planet-altitude.md](2-planet-altitude.md) end to end: reusable altitude and solar-event calculations, an authenticated REST endpoint, a typed web client, an Altitudes page, and automated coverage.

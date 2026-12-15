@@ -1,5 +1,7 @@
 # Planet altitude chart
 
+Status: done (2026-07-18)
+
 ## Objective
 
 Add a dedicated page that shows the topocentric altitude of selected Solar System objects over time for an Earth-based observer. Annotate the chart with sunrise, sunset, civil dawn and dusk, nautical dawn and dusk, and astronomical dawn and dusk.

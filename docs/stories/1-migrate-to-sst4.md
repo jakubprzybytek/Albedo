@@ -1,5 +1,7 @@
 # Migrate Albedo from SST 2 to SST 4.17.1
 
+Status: done (2026-07-15)
+
 ## Objective
 
 Migrate the Albedo infrastructure from SST 2.49.6 (CDK/CloudFormation) to SST 4.17.1 (Pulumi/Terraform-based components) while preserving the application's observable behavior:

@@ -1,6 +1,6 @@
 # Development
 
-This app is developed and delivered per the [continuous-delivery standard](https://github.com/jakubprzybytek/agent-playbook/blob/main/skills/continuous-delivery/STANDARD.md): develop on `dev`, every push to `main` goes through `int` to `prod`. This file holds what is specific to this app.
+This app is developed and delivered per the [delivery standard](https://github.com/jakubprzybytek/agent-playbook/blob/main/standards/delivery.md): develop on `dev`, every push to `main` goes through `int` to `prod`. This file holds what is specific to this app.
 
 ## Stages
 
@@ -10,7 +10,7 @@ This app is developed and delivered per the [continuous-delivery standard](https
 | `int` | https://int.albedoonline.com | the pipeline's tests |
 | `prod` | https://albedoonline.com | live |
 
-Albedo stores no data: the API computes everything from the ephemeris files bundled with the functions (`data/`, `packages/core`). So every stage behaves the same, apart from who may sign in.
+Albedo stores no data: the API computes everything from the ephemeris data bundled with the functions ([architecture.md](architecture.md#data)). So every stage behaves the same, apart from who may sign in.
 
 What differs per stage is decided in `infra/stage.ts`: the domain and the Cognito groups the API accepts.
 
@@ -50,9 +50,9 @@ E2E reports: `npm --prefix packages/web run test:e2e:report`.
 - **After the prod deploy:** the pipeline only checks that the site answers.
 - **Rollback:** run Continuous Delivery manually from the release tag ("Use workflow from"; `gh workflow run continuous-delivery.yaml --ref vM.N`).
 
-Ask before pushing changes that touch data, resources holding data, access, or cost (the standard, section 5). Here also: anything that changes the app clients, the accepted groups or the access check.
+Ask before pushing the changes listed in the [approvals standard](https://github.com/jakubprzybytek/agent-playbook/blob/main/standards/approvals.md#pushing-a-change). Here also: anything that changes the app clients, the accepted groups or the access check.
 
-Dependencies: Dependabot per the [dependabot standard](https://github.com/jakubprzybytek/agent-playbook/blob/main/skills/dependabot/STANDARD.md); pull requests run `.github/workflows/pull-request-checks.yaml`.
+Dependencies: Dependabot per the [dependencies standard](https://github.com/jakubprzybytek/agent-playbook/blob/main/standards/dependencies.md); pull requests run `.github/workflows/pull-request-checks.yaml`.
 
 ## Deviations
 

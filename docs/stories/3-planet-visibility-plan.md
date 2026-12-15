@@ -1,5 +1,7 @@
 # Planet visibility chart implementation plan
 
+Status: done (2026-07-31). Story: [3-planet-visibility.md](3-planet-visibility.md).
+
 ## Goal
 
 Implement [3-planet-visibility.md](3-planet-visibility.md) end to end: reusable daily rise, upper-transit, set, and solar-phase calculations; an authenticated paged API; a typed web client; a responsive and accessible Visibility chart; and automated coverage.
