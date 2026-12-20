@@ -110,11 +110,11 @@ export default function AltitudesQueryForm({ query }: AltitudesQueryFormProps): 
         <Grid container rowSpacing={1} columnSpacing={1}>
           <Grid size={{ xs: 6, sm: 6 }}>
             <DateTimePicker label="Start (UTC)" value={fromTde} onChange={setFromTde}
-              slotProps={{ textField: { size: 'small', error: dateError, helperText: dateError ? dateHelper : undefined, inputProps: { 'aria-label': 'Start (UTC)' } } }} />
+              slotProps={{ textField: { size: 'small', error: dateError, helperText: dateError ? dateHelper : undefined, slotProps: { htmlInput: { 'aria-label': 'Start (UTC)' } } } }} />
           </Grid>
           <Grid size={{ xs: 6, sm: 6 }}>
             <DateTimePicker label="End (UTC)" value={toTde} onChange={setToTde}
-              slotProps={{ textField: { size: 'small', error: dateError, helperText: dateError ? dateHelper : undefined, inputProps: { 'aria-label': 'End (UTC)' } } }} />
+              slotProps={{ textField: { size: 'small', error: dateError, helperText: dateError ? dateHelper : undefined, slotProps: { htmlInput: { 'aria-label': 'End (UTC)' } } } }} />
           </Grid>
           <ObserverLocationFields disabled={query.loading} location={location} onChanged={setLocation} updateValidation={updateValidation} />
         </Grid>

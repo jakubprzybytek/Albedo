@@ -63,8 +63,8 @@ export default function VisibilityQueryForm({ loading, error, onSubmit }: Props)
       </Select>
     </FormControl>
     <Grid container spacing={1}>
-      <Grid size={{ xs: 6, sm: 4 }}><DatePicker label="From date" value={fromDate} onChange={date => setFromDateStr(date && isValid(date) ? format(date, 'yyyy-MM-dd') : null)} slotProps={{ textField: { size: 'small', error: !datesValid, inputProps: { 'aria-label': 'From date' } } }} /></Grid>
-      <Grid size={{ xs: 6, sm: 4 }}><DatePicker label="To date" value={toDate} onChange={date => setToDateStr(date && isValid(date) ? format(date, 'yyyy-MM-dd') : null)} slotProps={{ textField: { size: 'small', error: !datesValid, helperText: !datesValid ? 'Use an ordered range shorter than ten calendar years' : undefined, inputProps: { 'aria-label': 'To date' } } }} /></Grid>
+      <Grid size={{ xs: 6, sm: 4 }}><DatePicker label="From date" value={fromDate} onChange={date => setFromDateStr(date && isValid(date) ? format(date, 'yyyy-MM-dd') : null)} slotProps={{ textField: { size: 'small', error: !datesValid, slotProps: { htmlInput: { 'aria-label': 'From date' } } } }} /></Grid>
+      <Grid size={{ xs: 6, sm: 4 }}><DatePicker label="To date" value={toDate} onChange={date => setToDateStr(date && isValid(date) ? format(date, 'yyyy-MM-dd') : null)} slotProps={{ textField: { size: 'small', error: !datesValid, helperText: !datesValid ? 'Use an ordered range shorter than ten calendar years' : undefined, slotProps: { htmlInput: { 'aria-label': 'To date' } } } }} /></Grid>
       <Grid size={{ xs: 12, sm: 4 }}><TextField size="small" label="Time zone" value={timeZone} onChange={event => setTimeZone(event.target.value)} error={!zoneValid} helperText={!zoneValid ? 'Use an IANA time zone' : undefined} /></Grid>
       <ObserverLocationFields disabled={loading} location={location} onChanged={setLocation} updateValidation={updateValidation} />
     </Grid>
