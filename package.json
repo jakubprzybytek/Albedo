@@ -22,7 +22,7 @@
     "sst": "4.17.2",
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
-    "typescript": "^5.8.3",
+    "typescript": "^7.0.2",
     "typescript-eslint": "^8.75.0",
     "vitest": "^5.1.2"
   },
